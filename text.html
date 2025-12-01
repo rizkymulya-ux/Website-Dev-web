@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perusahaan Developer Website - Aero Cyber</title>
+    <link rel="stylesheet" href="text.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Aero Cyber</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Selamat Datang di Aero Cyber</h1>
+        <p>Kami adalah ahli dalam pengembangan website modern dan inovatif.</p>
+        <button onclick="alert('Hubungi kami!')">Mulai Proyek</button>
+    </section>
+
+    <section id="about">
+        <h2>Tentang Kami</h2>
+        <p>Perusahaan kami didirikan pada 2025, fokus pada solusi digital untuk bisnis Anda.</p>
+    </section>
+
+    <section id="services">
+        <h2>Layanan Kami</h2>
+        <div class="service">
+            <h3>Web Development</h3>
+            <p>Buat website responsif dengan teknologi terbaru.</p>
+        </div>
+        <div class="service">
+            <h3>Mobile Apps</h3>
+            <p>Aplikasi Android/iOS yang user-friendly.</p>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="project">
+            <img src="Aero.png" alt="Proyek 1">
+            <p>Website E-commerce untuk Toko Online.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Kontak Kami</h2>
+
+        <!-- FORM TANPA BACKEND -->
+        <form id="contactForm" action="mailto:rizkymulya929@gmail.com" method="POST" enctype="text/plain">
+
+            <label>Nama</label>
+            <input type="text" value="Rizky Mulya" readonly>
+
+            <label>Email</label>
+            <input type="email" value="rizkymulya929@gmail.com" readonly>
+
+            <label>Pesan</label>
+            <textarea name="pesan" placeholder="Pesan Anda..." required></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Aero Cyber. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
